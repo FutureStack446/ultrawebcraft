@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Pricing Plans | UltraWebCraft - Scalable Solutions</title>
+    <meta name="description" content="Choose the perfect plan for your business. From our free Starter tier to Enterprise-grade solutions with dedicated support.">
+    <link rel="canonical" href="https://yourdomain.com/pricing.html">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">UltraWebCraft</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="pricing.html" class="active">Pricing</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="hamburger" id="hamburger">☰</div>
+    </nav>
+
+    <div class="main-content" style="padding-top: 120px; max-width: 1200px; margin: 0 auto;">
+        <h1 class="welcome-msg">Transparent Pricing</h1>
+
+        <div class="pricing-toggle-container">
+            <span>Monthly</span>
+            <label class="switch-toggle">
+                <input type="checkbox" id="pricingToggle">
+                <span class="slider"></span>
+            </label>
+            <span>Yearly <span style="color: var(--accent); font-size: 0.9rem;">(Save 20%)</span></span>
+        </div>
+
+        <div class="interactive-cards">
+            <div class="card" style="border: 1px solid rgba(255,255,255,0.1);">
+                <h3>Starter</h3>
+                <h2 style="color: white; margin: 1rem 0;">$0 <small class="price-period" style="font-size: 0.5em; opacity: 0.6;">/mo</small></h2>
+                <p>Basic analytics and 1 active project.</p>
+                <button class="hidden-btn" onclick="location.href='index.html'">Get Started</button>
+            </div>
+            <div class="card" style="border: 2px solid var(--primary-color);">
+                <span class="popular-badge">Most Popular</span>
+                <h3>Pro</h3>
+                <h2 style="color: white; margin: 1rem 0;"><span id="price-pro">$29</span> <small class="price-period" style="font-size: 0.5em; opacity: 0.6;">/mo</small></h2>
+                <p>Full AI tools, priority support, and unlimited projects.</p>
+                <button class="hidden-btn" style="background: var(--primary-color);" onclick="location.href='index.html'">Go Pro</button>
+            </div>
+            <div class="card" style="border: 1px solid rgba(255,255,255,0.1);">
+                <h3>Enterprise</h3>
+                <h2 style="color: white; margin: 1rem 0;">Custom</h2>
+                <p>Advanced security, dedicated manager, and API access.</p>
+                <button class="hidden-btn" onclick="location.href='contact.html'">Contact Sales</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2 class="welcome-msg">Frequently Asked Questions</h2>
+        <div class="search-bar" style="max-width: 100%; margin-bottom: 2rem;">
+            <input type="text" id="faqSearchInput" placeholder="Search FAQs..." style="width: 100%;">
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Can I change plans at any time?</span>
+                    <i class="arrow">▼</i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, you can upgrade or downgrade your plan at any time from your settings page. Changes to your billing will be reflected in your next cycle.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Is my data secure with UltraWebCraft?</span>
+                    <i class="arrow">▼</i>
+                </div>
+                <div class="faq-answer">
+                    <p>Absolutely. We use industry-standard AES-256 encryption and comply with international privacy regulations to ensure your data stays protected.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Do you offer a free trial for the Pro plan?</span>
+                    <i class="arrow">▼</i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, every new account starts with a 14-day Pro trial. No credit card is required to explore all our premium features.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What kind of API access is available?</span>
+                    <i class="arrow">▼</i>
+                </div>
+                <div class="faq-answer">
+                    <p>Our RESTful API allows you to integrate analytics and tool outputs directly into your own infrastructure. Enterprise users get dedicated high-concurrency endpoints.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Do you offer custom enterprise solutions?</span>
+                    <i class="arrow">▼</i>
+                </div>
+                <div class="faq-answer">
+                    <p>We do! For organizations requiring dedicated support and custom integrations, please contact our sales team via the Contact Us page.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>UltraWebCraft</h3>
+                <p>Scaling the world's most innovative interfaces with glassmorphism and AI-driven insights.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="features.html">Features</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="index.html">Login</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2024 UltraWebCraft International. All rights reserved.
+        </div>
+    </footer>
+
+    <div id="particles"></div>
+    <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

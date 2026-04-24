@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | UltraWebCraft Support & Sales</title>
+    <meta name="description" content="Get in touch with the UltraWebCraft team for sales inquiries, technical partnership, or general support.">
+    <link rel="canonical" href="https://yourdomain.com/contact.html">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">UltraWebCraft</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </div>
+        <div class="hamburger" id="hamburger">☰</div>
+    </nav>
+
+    <div class="main-content" style="padding-top: 120px; max-width: 800px; margin: 0 auto;">
+        <h1 class="welcome-msg">Get In Touch</h1>
+        <div class="card" style="text-align: left;">
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="input-group">
+                    <textarea style="width: 100%; padding: 1rem; border-radius: 12px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--glass-border); color: white; min-height: 150px;" placeholder="How can we help you?"></textarea>
+                </div>
+                <button type="submit" class="hidden-btn" style="width: 100%; background: var(--primary-color);">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>UltraWebCraft</h3>
+                <p>Scaling the world's most innovative interfaces with glassmorphism and AI-driven insights.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="features.html">Features</a>
+                <a href="pricing.html">Pricing</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2024 UltraWebCraft International. All rights reserved.
+        </div>
+    </footer>
+
+    <div id="particles"></div>
+    <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you! Our international support team will contact you shortly. ✉️');
+        });
+    </script>
+</body>
+</html>

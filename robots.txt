@@ -1,0 +1,20 @@
+# UltraWebCraft Robots.txt - Technical SEO
+User-agent: *
+
+# Allow crawling of public-facing marketing pages
+Allow: /index
+Allow: /features
+Allow: /pricing
+Allow: /contact
+
+# Disallow protected dashboard and account-related pages
+Disallow: /dashboard
+Disallow: /analytics
+Disallow: /reports
+Disallow: /tools
+Disallow: /support
+Disallow: /profile
+Disallow: /settings
+
+# Link to the sitemap to help bots find your public content
+Sitemap: https://yourdomain.com/sitemap.xml

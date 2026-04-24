@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-time Traffic Analytics | UltraWebCraft</title>
+    <meta name="description" content="Deep dive into your website performance with UltraWebCraft's global traffic analytics and data visualization tools.">
+    <link rel="canonical" href="https://yourdomain.com/analytics.html">
+
+    <!-- International SEO -->
+    <link rel="alternate" hreflang="en" href="https://yourdomain.com/analytics.html">
+    <link rel="alternate" hreflang="es" href="https://yourdomain.com/analytics.html">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">UltraWebCraft</div>
+        <div class="nav-links" id="navLinks">
+            <a href="dashboard.html" data-i18n="nav_dashboard">Dashboard</a>
+            <a href="analytics.html" class="active" data-i18n="nav_analytics">Analytics</a>
+            <a href="reports.html" data-i18n="nav_reports">Reports</a>
+            <a href="tools.html" class="mobile-only-link" data-i18n="side_tools">Tools</a>
+            <a href="support.html" class="mobile-only-link" data-i18n="side_support">Support</a>
+            <a href="settings.html" class="mobile-only-link" data-i18n="side_settings">Settings</a>
+        </div>
+        <div class="user-section">
+            <select class="lang-selector" id="langSwitcher">
+                <option value="en">EN</option>
+                <option value="es">ES</option>
+                <option value="fr">FR</option>
+            </select>
+            <div class="notification-bell" id="notificationBell">
+                🔔 <span class="notification-count" id="notificationCount">4</span>
+                <div class="notification-dropdown" id="notificationDropdown"></div>
+            </div>
+            <div class="user-avatar" id="userAvatar">
+                👤
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="profile.html">My Profile</a>
+                    <a href="settings.html">Settings</a>
+                    <a href="#" id="logoutBtn">Logout</a>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">☰</div>
+        </div>
+    </nav>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="dashboard.html" data-i18n="side_home">Home</a></li>
+                <li><a href="analytics.html" class="active" data-i18n="side_analytics">Analytics</a></li>
+                <li><a href="reports.html" data-i18n="side_reports">Reports</a></li>
+                <li><a href="tools.html" data-i18n="side_tools">Tools</a></li>
+                <li><a href="support.html" data-i18n="side_support">Support</a></li>
+            </ul>
+        </aside>
+        <main class="main-content">
+            <h1>Global Traffic Analytics 📊</h1>
+            <p>Dive deep into your website's performance with real-time data and comprehensive reports.</p>
+
+            <div class="filter-bar">
+                <div class="date-input-group">
+                    <label for="startDate">From:</label>
+                    <input type="date" id="startDate">
+                </div>
+                <div class="date-input-group">
+                    <label for="endDate">To:</label>
+                    <input type="date" id="endDate">
+                </div>
+                <button id="applyFilter" class="hidden-btn" style="margin-top: 0; padding: 0.6rem 2rem;">Apply Filter</button>
+            </div>
+
+            <div class="interactive-cards">
+                <div class="card"><h3>1.2M</h3><p>Page Views</p></div>
+                <div class="card"><h3>85k</h3><p>Active Users</p></div>
+                <div class="card"><h3>12%</h3><p>Conversion Rate</p></div>
+                <div class="card"><h3>0:45</h3><p>Avg. Session Duration</p></div>
+                <div class="card"><h3>32%</h3><p>Bounce Rate</p></div>
+                <div class="card"><h3>Organic</h3><p>Primary Traffic Source</p></div>
+                <div class="card"><h3>Desktop</h3><p>Dominant Device Type</p></div>
+                <div class="card"><h3>USA</h3><p>Top Performing Region</p></div>
+            </div>
+            <div class="chart-placeholder" id="trafficChartContainer">
+                <canvas id="trafficChart"></canvas>
+            </div>
+            <div class="chart-placeholder" id="geoChartContainer">
+                <canvas id="geoChart"></canvas>
+            </div>
+
+            <div class="section-header">
+                <h2>Top Traffic Sources</h2>
+            </div>
+            <div class="data-table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Source</th>
+                            <th>Visitors</th>
+                            <th>Change</th>
+                            <th>Conversion</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Google Search</td>
+                            <td>45,230</td>
+                            <td style="color: var(--accent);">+12%</td>
+                            <td>3.4%</td>
+                        </tr>
+                        <tr>
+                            <td>Direct Traffic</td>
+                            <td>12,800</td>
+                            <td style="color: var(--error);">-2%</td>
+                            <td>5.1%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>UltraWebCraft</h3>
+                <p>Scaling the world's most innovative interfaces with glassmorphism and AI-driven insights.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="analytics.html">Analytics</a>
+                <a href="tools.html">AI Tools</a>
+                <a href="reports.html">API Access</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="support.html">Documentation</a>
+                <a href="support.html">Help Center</a>
+                <a href="support.html">Status</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2024 UltraWebCraft International. Built for the future.
+        </div>
+    </footer>
+
+    <!-- Floating Particles Background -->
+    <div id="particles"></div>
+
+    <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+    <script src="script.js"></script>
+    <script src="charts.js"></script>
+</body>
+</html>

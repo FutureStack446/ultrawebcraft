@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Settings | UltraWebCraft Preferences</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">UltraWebCraft</div>
+        <div class="nav-links" id="navLinks">
+            <a href="dashboard.html" data-i18n="nav_dashboard">Dashboard</a>
+            <a href="analytics.html" data-i18n="nav_analytics">Analytics</a>
+            <a href="reports.html" data-i18n="nav_reports">Reports</a>
+            <a href="tools.html" class="mobile-only-link" data-i18n="side_tools">Tools</a>
+            <a href="support.html" class="mobile-only-link" data-i18n="side_support">Support</a>
+            <a href="settings.html" class="active mobile-only-link" data-i18n="side_settings">Settings</a>
+        </div>
+        <div class="user-section">
+            <div class="notification-bell" id="notificationBell">
+                🔔 <span class="notification-count" id="notificationCount">4</span>
+                <div class="notification-dropdown" id="notificationDropdown"></div>
+            </div>
+            <div class="user-avatar" id="userAvatar">
+                👤
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="profile.html">My Profile</a>
+                    <a href="settings.html">Settings</a>
+                    <a href="#" id="logoutBtn">Logout</a>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">☰</div>
+        </div>
+    </nav>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="dashboard.html">Home</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+        </aside>
+        <main class="main-content">
+            <h1>Account Settings ⚙️</h1>
+            <p>Customize your dashboard experience, privacy, and integrations.</p>
+            <div class="interactive-cards">
+                <div class="card"><h3>General Preferences</h3><p>Language, timezone, display</p></div>
+                <div class="card"><h3>Notification Settings</h3><p>Email, push, in-app alerts</p></div>
+                <div class="card"><h3>Privacy & Security</h3><p>Two-factor authentication</p></div>
+                <div class="card"><h3>Integrations</h3><p>Connect third-party services</p></div>
+            </div>
+            <div class="card" style="margin-top: 3rem; text-align: left;">
+                <h3>Preference Center</h3>
+                <div style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                    <label style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: rgba(255,255,255,0.03); border-radius: 12px;">
+                        <span>Enable Desktop Notifications</span>
+                        <input type="checkbox" checked style="width: auto;">
+                    </label>
+                    <label style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: rgba(255,255,255,0.03); border-radius: 12px;">
+                        <span>Dark Mode (Always On)</span>
+                        <input type="checkbox" checked style="width: auto;">
+                    </label>
+                    <label style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: rgba(255,255,255,0.03); border-radius: 12px;">
+                        <span>Show Activity in Public Profile</span>
+                        <input type="checkbox" style="width: auto;">
+                    </label>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-col"><h3>UltraWebCraft</h3><p>Scaling the world's most innovative interfaces with glassmorphism and AI-driven insights.</p></div>
+            <div class="footer-col"><h4>Product</h4><a href="analytics.html">Analytics</a><a href="tools.html">AI Tools</a><a href="reports.html">API Access</a></div>
+            <div class="footer-col"><h4>Support</h4><a href="support.html">Documentation</a><a href="support.html">Help Center</a><a href="support.html">Status</a></div>
+            <div class="footer-col"><h4>Legal</h4><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a></div>
+        </div>
+        <div class="footer-bottom">© 2024 UltraWebCraft International. Built for the future.</div>
+    </footer>
+    <div id="particles"></div>
+    <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
